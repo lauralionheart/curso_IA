@@ -1,0 +1,13 @@
+Titanic Dataset EDA informe:
+
+1. Descripción general:
+    - El conjunto de datos tiene 891 filas y 12 columnas.
+    - Los valores faltantes para "Age" se han rellenado con la mediana y los de "Embarked" con la moda.
+
+2- Ideas:
+    - Las tasas de supervivencia son mas altas para los pasajeros de primera clase (62%) y mas baja para los pasajeros de tercera clase (24%)
+    - La mayoria de pasajeros tenían edades entre 20 - 40 años
+    - Hay una correlacion positiva entre tarifa y supervivencia 
+
+3- Conocimientos visuales:
+    - Adjuntas capturas de pantalla 
