@@ -36,11 +36,11 @@ first_class = df[df["Pclass"] == 1]
 
 #mostrar grafico de barras (tasa de supervivencia por clase)
 
-# survival_by_class = df.groupby("Pclass")["Survived"].mean()
-# survival_by_class.plot(kind="bar", color="skyblue")
-# plt.title("Survival Rate by class")
-# plt.ylabel("Survival Rate")
-# plt.show()
+survival_by_class = df.groupby("Pclass")["Survived"].mean()
+survival_by_class.plot(kind="bar", color="skyblue")
+plt.title("Survival Rate by class")
+plt.ylabel("Survival Rate")
+plt.show()
 
 #creamos un histograma para la distribucion de la edad
 
@@ -52,10 +52,10 @@ plt.show()
 
 #diagrama de dispersion de edad vs tarifa
 
-# plt.scatter(df["Age"],df["Fare"],alpha=0.5,color="green")
-# plt.title("Age vs Fare")
-# plt.xlabel("Age")
-# plt.ylabel("Fare")
-# plt.show()
+plt.scatter(df["Age"],df["Fare"],alpha=0.5,color="green")
+plt.title("Age vs Fare")
+plt.xlabel("Age")
+plt.ylabel("Fare")
+plt.show()
 
 
